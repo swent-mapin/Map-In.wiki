@@ -1,5 +1,3 @@
-# Wiki
-
 ## Decisions
 
 ## Naming Conventions
