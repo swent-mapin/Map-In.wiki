@@ -53,7 +53,7 @@
 
 ### Account / Authentication
 - As a user, I want to **create an account** so that I can access the application.  
-- As a user, I want to **log in to my account** so that I can retrieve my events and my own memories.  
+- As a user, I want to **log in to my account** so that I can see my events and my own memories.  
 
 ### Events
 - As a user, I want to **create an event** so that I can find people to do a certain activity.  
@@ -63,5 +63,6 @@
 - As a user, I want to **add memories (images, videos, text, sounds) to a finished event** so that I can preserve my personal experiences.  
 
 ### Map
+- As a user, I want to **freely navigate the map** so that I can explore different areas and discover events happening nearby or in other locations.
 - As a user, I want to **see only my memories displayed on a map** so that I can visualize where I created my memories.
 - As a user, I want to **see every available event displayed on a map** so I can decide which one to join. 
