@@ -1,4 +1,6 @@
 ## Decisions
+We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
+Further decisions will be documented here as the project progresses.  
 
 ## Naming Conventions
 
