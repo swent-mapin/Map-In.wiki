@@ -4,7 +4,10 @@ https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?node-id=30-2&p=f&t=Mp
 
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
-Further decisions will be documented here as the project progresses.  
+Further decisions will be documented here as the project progresses.
+
+## Stand-Up meetings
+The stand-up meetings are on Monday at 6pm and on Thursday on 3pm.
 
 ## Naming Conventions
 
