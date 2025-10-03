@@ -7,7 +7,7 @@ We held our first team meeting and aligned on the initial setup, communication t
 Further decisions will be documented here as the project progresses.
 
 ## Stand-Up meetings
-The stand-up meetings are on Monday at 6pm and on Thursday on 3pm.
+The stand-up meetings are on Monday at 7pm and on Thursday on 3pm.
 
 ## Naming Conventions
 
