@@ -1,3 +1,7 @@
+## Figma
+Here's the link of our Figma :
+https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?node-id=30-2&p=f&t=Mpc9dj28ttfj9CKq-0
+
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
 Further decisions will be documented here as the project progresses.  
