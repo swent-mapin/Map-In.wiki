@@ -9,5 +9,5 @@
   *Potential solution:* Implement a reporting system so that users can flag content or plan for basic automated filters (e.g., banned words, size/type checks on media). Consider defining moderation roles or escalation procedures early?
 
 - **API quotas, billing, and key leakage (Google Maps/Firebase):**
-Why: Quota exhaustion breaks core flows; leaked keys incur costs.
-Mitigation: Restrict API keys by app/package & SHA-1; enable usage quotas/alerts; separate dev/prod keys; rotate keys; mock services in tests.
+   Why: Quota exhaustion breaks core flows; leaked keys incur costs.
+   Mitigation: Restrict API keys by app/package & SHA-1; enable usage quotas/alerts; separate dev/prod keys; rotate keys; mock services in tests.
