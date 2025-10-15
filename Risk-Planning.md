@@ -7,3 +7,7 @@
 - **Content moderation (inappropriate or harmful content):**  
   Since users can add media and text memories, there is a risk that someone might post offensive, hateful, or otherwise inappropriate content. This could harm the community and expose the team to liability.  
   *Potential solution:* Implement a reporting system so that users can flag content or plan for basic automated filters (e.g., banned words, size/type checks on media). Consider defining moderation roles or escalation procedures early?
+
+- **API quotas, billing, and key leakage (Google Maps/Firebase):**
+Why: Quota exhaustion breaks core flows; leaked keys incur costs.
+Mitigation: Restrict API keys by app/package & SHA-1; enable usage quotas/alerts; separate dev/prod keys; rotate keys; mock services in tests.
