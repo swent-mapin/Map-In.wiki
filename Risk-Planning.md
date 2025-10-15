@@ -10,4 +10,4 @@
 
 - **API quotas, billing, and key leakage (Google Maps/Firebase):**
    Why: Quota exhaustion breaks core flows; leaked keys incur costs.
-   *Mitigation:* Restrict API keys by app/package & SHA-1; enable usage quotas/alerts; separate dev/prod keys; rotate keys; mock services in tests.
+   *Potential solution:* Restrict API keys by app/package & SHA-1; enable usage quotas/alerts; separate dev/prod keys; rotate keys; mock services in tests.
