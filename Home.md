@@ -2,7 +2,7 @@
 Here's the link of our Figma :
 [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?node-id=30-2&p=f&t=Mpc9dj28ttfj9CKq-0)
 
-Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275282959693538821&node-id=238-48&p=f&t=HlfEGhZuKiksWHsJ-0)
+Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275619501537243339&node-id=238-48&p=f&t=Fw7MEgdMKupFsyBM-0)
 
 ## Architecture Diagram
 Here's the link of our Architecture Diagram :
