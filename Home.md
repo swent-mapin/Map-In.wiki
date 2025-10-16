@@ -20,6 +20,7 @@ The stand-up meetings are on Monday at 7pm and on Thursday on 3pm.
 - `fix/issue-number`        Bug fixes  
 - `refactor/component-name`    Code improvements
 - `docs/section-name`          Documentation updates
+- `test/package-name`          Test additions
 
 ### Commits Naming Conventions
 
