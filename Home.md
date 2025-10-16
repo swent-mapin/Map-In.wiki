@@ -1,3 +1,8 @@
+## M1 APK 
+
+In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/18577552647 
+
+
 ## Figma
 Here's the link of our Figma :
 [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?node-id=30-2&p=f&t=Mpc9dj28ttfj9CKq-0)
