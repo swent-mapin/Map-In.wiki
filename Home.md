@@ -10,8 +10,8 @@ Here's the link of our Figma :
 Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275690016325390039&node-id=238-48&p=f&t=2B8ru3yUVYpRWBZv-0)
 
 ## Architecture Diagram
-Here's the link of our Architecture Diagram :
-https://excalidraw.com/#json=LzfBjkaA-xdsQFZTK7The,idiirVAGALG5vduqGAeB9w
+Here's the Architecture Diagram :
+<img width="4000" height="800" alt="Screenshot 2025-10-17 162819" src="https://github.com/user-attachments/assets/efec77a3-d11b-432d-80f2-587723d5e564" />
 
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
