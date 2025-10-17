@@ -7,7 +7,7 @@ In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/185
 Here's the link of our Figma :
 [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?node-id=30-2&p=f&t=Mpc9dj28ttfj9CKq-0)
 
-Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275619501537243339&node-id=238-48&p=f&t=Fw7MEgdMKupFsyBM-0)
+Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275690016325390039&node-id=238-48&p=f&t=2B8ru3yUVYpRWBZv-0)
 
 ## Architecture Diagram
 Here's the link of our Architecture Diagram :
