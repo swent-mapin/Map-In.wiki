@@ -11,7 +11,7 @@ Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelm
 
 ## Architecture Diagram
 Here's the Architecture Diagram :
-<img width="2462" height="799" alt="Screenshot 2025-11-07 034606" src="https://github.com/user-attachments/assets/0a173008-5931-4e38-bb0f-87ebce469cac" />
+<img width="2089" height="677" alt="Screenshot 2025-11-13 204227" src="https://github.com/user-attachments/assets/7c61a151-6e79-4895-90af-be0cf1eacbe2" />
 
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
