@@ -4,7 +4,7 @@
 In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/18577552647 
 
 ### M2
-In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/19350167594/artifacts/4563188483
+Download Link : https://github.com/swent-mapin/Map-In/actions/runs/19355740323/artifacts/4565069259
 
 
 ## Figma
