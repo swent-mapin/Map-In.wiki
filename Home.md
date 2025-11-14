@@ -16,17 +16,12 @@ Figma version for the M2: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelm
 
 ## Architecture Diagram
 
-### M1 Version :
-
 Here's the Architecture Diagram:
 
 The following image doesn't show properly because it's very wide. We suggest downloading it or opening it in a new tab. We Are sorry for the inconvenience. 
 
 <img width="6708" height="1412" alt="test" src="https://github.com/user-attachments/assets/dbc23861-66e2-48d8-af65-4434c6fe93d5" />
 
-### M2 Version :
-
-Here is the PR link to a complete architecture diagram for M2: https://github.com/swent-mapin/Map-In/pull/250 
 
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
