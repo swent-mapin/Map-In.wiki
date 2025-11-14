@@ -1,6 +1,10 @@
-## M1 APK 
+## APK 
 
+### M1
 In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/18577552647 
+
+###M2
+In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/19350167594/artifacts/4563188483
 
 
 ## Figma
