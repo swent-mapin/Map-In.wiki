@@ -13,6 +13,8 @@ Here's the link of our Figma :
 
 Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2275690016325390039&node-id=238-48&p=f&t=2B8ru3yUVYpRWBZv-0)
 
+Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2286119313603404207&node-id=415-64&p=f&t=TAdktZvEnuV0JmuZ-0)
+
 ## Architecture Diagram
 
 ### M1 Version :
