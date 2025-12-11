@@ -1,9 +1,8 @@
 ## New Arch Diagram
 
+``` mermaid 
 
-``` mermaid
 graph TD
-    %% UNIVERSAL PALETTE (Works in Light & Dark)
     classDef ui fill:#4dabf5,stroke:#1769aa,stroke-width:2px;
     classDef repo fill:#ffb74d,stroke:#e65100,stroke-width:2px;
     classDef source fill:#81c784,stroke:#2e7d32,stroke-width:2px;
@@ -12,7 +11,6 @@ graph TD
     subgraph "UI Layer (Presentation)"
         direction TB
 
-        %% FIX: Added ID (AuthFeat) separate from Label ["Auth Feature"]
         subgraph AuthFeat ["Auth Feature"]
             direction TB
             AuthVM([Auth ViewModel])
@@ -69,10 +67,9 @@ graph TD
         Firestore[(Cloud Firestore)]
         Room[(Local Room DB)]
         Mapbox{{Mapbox API}}
-        AIService{{AI Service (Local/Stub)}}
+        AIService{{"AI Service (Local/Stub)"}}
     end
 
-    %% Dependencies
     AuthVM --> UserRepo
     ProfileVM --> UserRepo
     
@@ -95,15 +92,13 @@ graph TD
     
     LocRepo --> Mapbox
     
-    %% Styling
     class AuthVM,SignIn,BioLock,MapVM,MapScreen,MapSheet,EventVM,AddEvent,EventList,ChatVM,ChatScreens,ProfileVM,ProfileScreen ui;
     class UserRepo,EventRepo,LocRepo,ChatRepo,AIRepo repo;
     class Firestore,Room,Mapbox,AIService source;
-    
-    %% FIX: Now referencing the IDs (AuthFeat, MapFeat, etc)
     class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
 
 ```
+
 
 ## APK 
 
