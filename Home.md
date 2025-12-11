@@ -59,7 +59,7 @@ graph TD
         ChatRepo[Conversation/Chat Repository]
     end
 
-    subgraph DataSources ["Data Sources (External & Local)"]
+    subgraph DataSources ["Data Sources (External and local)"]
         direction TB
         Firestore[(Cloud Firestore)]
         Room[(Local Room DB)]
