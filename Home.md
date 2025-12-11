@@ -1,18 +1,20 @@
 ## New Arch Diagram
 
+
 ``` mermaid
 
 graph TD
-    %% LIGHT MODE PALETTE
-    classDef ui fill:#e3f2fd,stroke:#1565c0,stroke-width:2px,color:#000000;
-    classDef repo fill:#fff3e0,stroke:#e65100,stroke-width:2px,color:#000000;
-    classDef source fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px,color:#000000;
-    classDef feature fill:#ffffff,stroke:#90a4ae,stroke-width:2px,stroke-dasharray: 5 5,color:#000000;
+    %% UNIVERSAL PALETTE (Works in Light & Dark)
+    classDef ui fill:#4dabf5,stroke:#1769aa,stroke-width:2px;
+    classDef repo fill:#ffb74d,stroke:#e65100,stroke-width:2px;
+    classDef source fill:#81c784,stroke:#2e7d32,stroke-width:2px;
+    classDef feature fill:none,stroke:#90a4ae,stroke-width:2px,stroke-dasharray: 5 5;
 
     subgraph "UI Layer (Presentation)"
         direction TB
 
-        subgraph "Auth Feature"
+        %% FIX: Added ID (AuthFeat) separate from Label ["Auth Feature"]
+        subgraph AuthFeat ["Auth Feature"]
             direction TB
             AuthVM([Auth ViewModel])
             SignIn[SignIn Screen]
@@ -21,7 +23,7 @@ graph TD
             AuthVM <--> BioLock
         end
 
-        subgraph "Map Feature (Core)"
+        subgraph MapFeat ["Map Feature (Core)"]
             direction TB
             MapVM([Map ViewModel])
             MapScreen[Map Screen]
@@ -30,7 +32,7 @@ graph TD
             MapVM <--> MapSheet
         end
 
-        subgraph "Event Feature"
+        subgraph EventFeat ["Event Feature"]
             direction TB
             EventVM([Event ViewModel])
             AddEvent[Add/Edit Event Screens]
@@ -39,14 +41,14 @@ graph TD
             EventVM <--> EventList
         end
 
-        subgraph "Social Feature"
+        subgraph SocialFeat ["Social Feature"]
             direction TB
             ChatVM([Chat/Friends ViewModel])
             ChatScreens[Chat & Friend Screens]
             ChatVM <--> ChatScreens
         end
         
-        subgraph "Profile Feature"
+        subgraph ProfileFeat ["Profile Feature"]
             direction TB
             ProfileVM([Profile ViewModel])
             ProfileScreen[Profile Screen]
@@ -54,7 +56,7 @@ graph TD
         end
     end
 
-    subgraph "Data Layer (Business Logic)"
+    subgraph DataLayer ["Data Layer (Business Logic)"]
         direction TB
         UserRepo[User Profile Repository]
         EventRepo[Event Repository]
@@ -63,12 +65,12 @@ graph TD
         AIRepo[AI Assistant Repository]
     end
 
-    subgraph "External and Local Data"
+    subgraph ExternalData ["External and Local Data"]
         direction TB
         Firestore[(Cloud Firestore)]
         Room[(Local Room DB)]
         Mapbox{{Mapbox API}}
-        AIService{{AI Service}}
+        AIService{{AI Service (Local/Stub)}}
     end
 
     %% Dependencies
@@ -98,8 +100,9 @@ graph TD
     class AuthVM,SignIn,BioLock,MapVM,MapScreen,MapSheet,EventVM,AddEvent,EventList,ChatVM,ChatScreens,ProfileVM,ProfileScreen ui;
     class UserRepo,EventRepo,LocRepo,ChatRepo,AIRepo repo;
     class Firestore,Room,Mapbox,AIService source;
-    class "Auth Feature","Map Feature (Core)","Event Feature","Social Feature","Profile Feature" feature;
-
+    
+    %% FIX: Now referencing the IDs (AuthFeat, MapFeat, etc)
+    class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
 ```
 
 ## APK 
