@@ -3,9 +3,9 @@
 ``` mermaid 
 
 graph TD
-    classDef ui fill:#4dabf5,stroke:#1769aa,stroke-width:2px;
-    classDef repo fill:#ffb74d,stroke:#e65100,stroke-width:2px;
-    classDef source fill:#81c784,stroke:#2e7d32,stroke-width:2px;
+    classDef ui fill:#bbdefb,stroke:#0d47a1,stroke-width:2px,color:#000000;
+    classDef repo fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,color:#000000;
+    classDef source fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#000000;
     classDef feature fill:none,stroke:#90a4ae,stroke-width:2px,stroke-dasharray: 5 5;
 
     subgraph "UI Layer (Presentation)"
@@ -96,7 +96,6 @@ graph TD
     class UserRepo,EventRepo,LocRepo,ChatRepo,AIRepo repo;
     class Firestore,Room,Mapbox,AIService source;
     class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
-
 ```
 
 
