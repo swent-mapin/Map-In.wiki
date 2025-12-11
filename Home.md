@@ -3,13 +3,18 @@
 ``` mermaid 
 
 graph TD
+    %% PALETTE: Red-Blue-Yellow
     classDef ui fill:#bbdefb,stroke:#0d47a1,stroke-width:2px,color:#000000;
     classDef repo fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,color:#000000;
     classDef source fill:#ffcdd2,stroke:#c62828,stroke-width:2px,color:#000000;
     classDef feature fill:none,stroke:#90a4ae,stroke-width:2px,stroke-dasharray: 5 5;
 
+    %% VISUAL TWEAK: Make lines smooth curves to reduce visual "knots"
+    linkStyle default interpolate basis
+
     subgraph "UI Layer (Presentation)"
-        direction TB
+        %% CHANGE: Spread features horizontally to reduce overlapping arrows
+        direction LR
 
         subgraph AuthFeat ["Auth Feature"]
             direction TB
@@ -54,7 +59,8 @@ graph TD
     end
 
     subgraph DataLayer ["Data Layer (Business Logic)"]
-        direction TB
+        %% CHANGE: Spread Repos horizontally to match the UI layer above
+        direction LR
         UserRepo[User Profile Repository]
         EventRepo[Event Repository]
         LocRepo[Location Repository]
@@ -63,7 +69,7 @@ graph TD
     end
 
     subgraph ExternalData ["External and Local Data"]
-        direction TB
+        direction LR
         Firestore[(Cloud Firestore)]
         Room[(Local Room DB)]
         Mapbox{{Mapbox API}}
@@ -96,8 +102,9 @@ graph TD
     class UserRepo,EventRepo,LocRepo,ChatRepo,AIRepo repo;
     class Firestore,Room,Mapbox,AIService source;
     class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
-```
 
+
+```
 
 ## APK 
 
