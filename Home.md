@@ -2,7 +2,6 @@
 
 
 ``` mermaid
-
 graph TD
     %% UNIVERSAL PALETTE (Works in Light & Dark)
     classDef ui fill:#4dabf5,stroke:#1769aa,stroke-width:2px;
@@ -103,6 +102,7 @@ graph TD
     
     %% FIX: Now referencing the IDs (AuthFeat, MapFeat, etc)
     class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
+
 ```
 
 ## APK 
