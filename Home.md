@@ -1,3 +1,111 @@
+## New Arch Diagram
+
+
+``` mermaid
+graph TD
+    %% Define Styles
+    classDef ui fill:#e1f5fe,stroke:#01579b,stroke-width:2px;
+    classDef repo fill:#fff3e0,stroke:#e65100,stroke-width:2px;
+    classDef source fill:#e8f5e9,stroke:#1b5e20,stroke-width:2px;
+    classDef feature fill:#ffffff,stroke:#cfd8dc,stroke-width:2px,stroke-dasharray: 5 5;
+
+    %% NOTICE: Added IDs (AuthFeat) before the Label ["..."]
+    subgraph AuthFeat ["Auth Feature"]
+        direction TB
+        AuthVM([Auth ViewModel])
+        SignIn[SignIn Screen]
+        BioLock[Biometric Lock]
+        AuthVM <--> SignIn
+        AuthVM <--> BioLock
+    end
+
+    subgraph MapFeat ["Map Feature (Core)"]
+        direction TB
+        MapVM([Map ViewModel])
+        MapScreen[Map Screen]
+        MapSheet[Bottom Sheet]
+        MapVM <--> MapScreen
+        MapVM <--> MapSheet
+    end
+
+    subgraph EventFeat ["Event Feature"]
+        direction TB
+        EventVM([Event ViewModel])
+        AddEvent[Add/Edit Event Screens]
+        EventList[Event List/Details]
+        EventVM <--> AddEvent
+        EventVM <--> EventList
+    end
+
+    subgraph SocialFeat ["Social Feature"]
+        direction TB
+        ChatVM([Chat/Friends ViewModel])
+        ChatScreens[Chat & Friend Screens]
+        ChatVM <--> ChatScreens
+    end
+    
+    subgraph ProfileFeat ["Profile Feature"]
+        direction TB
+        ProfileVM([Profile ViewModel])
+        ProfileScreen[Profile Screen]
+        ProfileVM <--> ProfileScreen
+    end
+
+    subgraph DataLayer ["Data Layer (Business Logic)"]
+        direction TB
+        UserRepo[User Profile Repository]
+        EventRepo[Event Repository]
+        LocRepo[Location Repository]
+        ChatRepo[Conversation/Chat Repository]
+    end
+
+    subgraph DataSources ["Data Sources (External & Local)"]
+        direction TB
+        Firestore[(Cloud Firestore)]
+        Room[(Local Room DB)]
+        Mapbox{{Mapbox API}}
+        OpenAI{{OpenAI / AI Service}}
+    end
+
+    %% Dependencies: UI -> Data
+    AuthVM --> UserRepo
+    ProfileVM --> UserRepo
+    
+    MapVM --> LocRepo
+    MapVM --> EventRepo
+    MapVM --> UserRepo
+    
+    EventVM --> EventRepo
+    EventVM --> LocRepo
+    
+    ChatVM --> ChatRepo
+    ChatVM --> UserRepo
+
+    %% Dependencies: Data -> Sources
+    UserRepo --> Firestore
+    EventRepo --> Firestore
+    EventRepo --> Room
+    ChatRepo --> Firestore
+    
+    LocRepo --> Mapbox
+    LocRepo --> OpenAI
+    
+    %% Styling Assignment
+    class AuthVM,SignIn,BioLock,MapVM,MapScreen,MapSheet,EventVM,AddEvent,EventList,ChatVM,ChatScreens,ProfileVM,ProfileScreen ui;
+    class UserRepo,EventRepo,LocRepo,ChatRepo repo;
+    class Firestore,Room,Mapbox,OpenAI source;
+
+    %% FIX: Referencing the IDs (AuthFeat) instead of the strings
+    class AuthFeat,MapFeat,EventFeat,SocialFeat,ProfileFeat feature;
+
+```
+
+
+
+
+
+
+
 ## APK 
 
 ### M1
