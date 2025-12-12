@@ -1,4 +1,6 @@
-## New Arch Diagram
+## Architecture Diagram
+
+Below is a view of a Github-Integrated (using mermaid) Architecture Diagram.
 
 ``` mermaid 
 
@@ -105,6 +107,12 @@ graph TD
 
 
 ```
+
+As arrows are crowded in the repo part, for better visibility, [click here to access an Excalidraw diagram](https://excalidraw.com/#json=frcAnuGsxNtZ8QnhpQ_nH,xLeBgQut5ba3iwm0UIbUhA). We also also give a PNG below.
+
+<img width="4955" height="2133" alt="euh" src="https://github.com/user-attachments/assets/be76fa1a-169a-418e-b11d-e98626cdfab1" />
+
+
 
 ## APK 
 
