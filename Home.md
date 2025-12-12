@@ -23,6 +23,9 @@ Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelm
 
 Figma version for the M2: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2286119313603404207&node-id=415-64&p=f&t=TAdktZvEnuV0JmuZ-0)
 
+##Alpha Version of the APP
+1. Send your email to mapin.team.contact@gmail.com
+2. Click [text](https://play.google.com/apps/internaltest/4701709624851739344) to join the anticipated access
 
 ## Decisions
 We held our first team meeting and aligned on the initial setup, communication tools, and project organization.  
