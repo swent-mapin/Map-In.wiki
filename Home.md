@@ -24,7 +24,7 @@ Figma version for the M1: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelm
 
 Figma version for the M2: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2286119313603404207&node-id=415-64&p=f&t=TAdktZvEnuV0JmuZ-0)
 
-Figma version for the M3: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2298656481529862381&node-id=489-368&p=f&t=PMFypE7ABV1A0kF2-0)
+Figma version for the M3: [Link](https://www.figma.com/design/1O4tdBFh8A6mPBKelmKLjo/Map-In?version-id=2298714793743275581&node-id=489-368&p=f&t=xXsFc2BdXxhCRsLM-0)
 
 ## Alpha Version of the APP
 1. Send your Gmail account to mapin.team.contact@gmail.com & wait for confirmation
