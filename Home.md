@@ -14,7 +14,7 @@ In Artifacts of this run: https://github.com/swent-mapin/Map-In/actions/runs/185
 [Download Link](https://github.com/swent-mapin/Map-In/actions/runs/19355740323/artifacts/4565069259)
 
 ### M3
--------------------------------- ICI -------------------------------------
+[Download Link](https://github.com/swent-mapin/Map-In/actions/runs/20324550041/artifacts/4907089474)
 
 ## Figma
 Here's the link of our Figma :
