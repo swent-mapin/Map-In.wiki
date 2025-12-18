@@ -3,7 +3,7 @@
 <img src="https://github.com/user-attachments/assets/37ca842c-96d8-42f3-abca-4a3be2dba5c6" width="100%" />
 
 
-[Link to Excalidraw](https://excalidraw.com/#json=eQsc-cu0dPSd0cFuJvPTc,wAq2zUT_4USJ6sP1JcGehw). We also also give a PNG below.
+[Link to Excalidraw](https://excalidraw.com/#json=eQsc-cu0dPSd0cFuJvPTc,wAq2zUT_4USJ6sP1JcGehw).
 
 
 ## APK 
