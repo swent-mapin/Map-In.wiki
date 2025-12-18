@@ -1,7 +1,6 @@
 ## Architecture Diagram
 
-<img  src="https://github.com/user-attachments/assets/31d58ef6-f91b-45d5-99ac-ef3bfb46096e" width="100%" />
-
+<img width="100%" src="https://github.com/user-attachments/assets/848f4f38-1275-44f5-b98e-d60fe02b03b0" />
 
 [Link to Excalidraw](https://excalidraw.com/#json=1EvxBEO5-hmjNuO9HbyP8,gxxyMZ2aC0crkX2TlcdU7g).
 
